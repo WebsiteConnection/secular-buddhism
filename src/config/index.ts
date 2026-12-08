@@ -35,7 +35,7 @@ export const SITE_CONTENT: SiteContent = {
     },
     {
       name: "Naturalistic Buddhism",
-      summary: "A practice based on a contemporary, carefully-reasoned interpretation of the Buddha's early teachings by Gil Fronsdal, with links to his media presentations and other services at the Center.",
+      summary: "A practice based on a supernatural-free interpretation of the Buddha's early teachings by Gil Fronsdal, with links to media presentations and other services at his California Center.",
       image: "/gil.png",
       links: [
         { text: "Insight Center", href: "https://www.insightmeditationcenter.org/" },
@@ -53,7 +53,7 @@ export const SITE_CONTENT: SiteContent = {
     },
     {
       name: "Noah Rasheta",
-      summary: "Host of the Secular Buddhism Podcast, and developer of a repository filled with Buddhist information resources accessible through AI-powered chat.",
+      summary: "Host of the Secular Buddhism Podcast, and developer of a repository with Buddhist information resources accessible through AI-powered chat.",
       image: "/noah.png",
       links: [
         { text: "8-Fold Path", href: "https://eightfoldpath.com" },
